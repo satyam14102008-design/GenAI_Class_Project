@@ -1,0 +1,41 @@
+{
+  "model_name": "Fine-Tuned GPT-2 Decoder",
+  "base_model": "gpt2",
+  "device": "cuda",
+  "epochs": 4,
+  "train_documents": 648,
+  "val_documents": 81,
+  "best_val_loss": 3.7641,
+  "elapsed_sec": 166.86,
+  "output_dir": "C:\\Users\\satya\\Downloads\\AI_T\\AI_T\\models\\gpt2_decoder_tutor",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.1687,
+      "val_loss": 3.7739,
+      "val_perplexity": 43.55
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.582,
+      "val_loss": 3.7641,
+      "val_perplexity": 43.12
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.2541,
+      "val_loss": 3.8214,
+      "val_perplexity": 45.67
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.9836,
+      "val_loss": 3.8612,
+      "val_perplexity": 47.52
+    }
+  ],
+  "sample_generations": {
+    "Question: What is photosynthesis?\nAnswer:": "Question: What is photosynthesis?\nAnswer: Light, electrons and water are all photochemical catalysts that convert hydrogen into oxygen. Key takeaway from this diagram shows how light travels through an electron-carrying molecule (hence the name). Photosynthetic reactions like chloroplasts or chemical bonding",
+    "Gravity is the force that": "Gravity is the force that compresses matter; mass (g) equals density. Gravity transfers energy to a substance, converting it into heat and water vapor for heating or cooling purposes...\nHeat dissolves hydrogen ions inside molecules so they cannot be converted back toward oxygen through reactions like"
+  }
+}

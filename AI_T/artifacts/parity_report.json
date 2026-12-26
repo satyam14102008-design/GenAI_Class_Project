@@ -1,0 +1,141 @@
+{
+  "device": "cuda",
+  "deterministic_settings": {
+    "num_beams": 1,
+    "do_sample": false,
+    "max_new_tokens": 96
+  },
+  "num_samples": 7,
+  "checkpoint_compatibility": {
+    "compatible": true,
+    "errors": [],
+    "encoder_tensor_count": 75,
+    "decoder_tensor_count": 116,
+    "d_model": 512,
+    "vocab_size": 32128,
+    "encoder_dir": "C:\\Users\\satya\\Downloads\\AI_T\\AI_T\\models\\encoder",
+    "decoder_dir": "C:\\Users\\satya\\Downloads\\AI_T\\AI_T\\models\\decoder"
+  },
+  "parameters": {
+    "combined_params": 76961152,
+    "encoder_params": 35332800,
+    "decoder_params": 58077888,
+    "split_total_params": 93410688,
+    "note": "Split total includes an independent shared embedding copy inside the Decoder (+16.4M params for 32128x512) so both processes run with zero shared memory."
+  },
+  "memory_rss_mb": {
+    "combined_delta_mb": 165.84,
+    "split_delta_mb": 42.2
+  },
+  "summary": {
+    "exact_match_count": 7,
+    "exact_match_rate": 1.0,
+    "mean_token_f1_vs_combined": 1.0,
+    "max_encoder_hidden_abs_diff": 0.0,
+    "max_decoder_logits_abs_diff": 0.0,
+    "avg_combined_latency_ms": 2768.21,
+    "avg_split_encoder_latency_ms": 69.76,
+    "avg_split_decoder_latency_ms": 7931.0,
+    "avg_split_total_latency_ms": 8000.76
+  },
+  "comparisons": [
+    {
+      "id": "edu_0343",
+      "task_type": "document_analysis",
+      "exact_match": true,
+      "combined_vs_split_token_f1": 1.0,
+      "encoder_hidden_max_abs_diff": 0.0,
+      "decoder_logits_max_abs_diff": 0.0,
+      "combined_latency_ms": 2938.2,
+      "split_encoder_latency_ms": 59.46,
+      "split_decoder_latency_ms": 3996.73,
+      "split_total_latency_ms": 4056.19,
+      "combined_output": "Summary: Federal responsibilities were reformed through federal taxation, public works, and social security. Key Takeaways: FDIC; fiscal reform; economic recovery. Explanation: The New Deal strengthened federal responsibilities and expanded federal spending.",
+      "split_output": "Summary: Federal responsibilities were reformed through federal taxation, public works, and social security. Key Takeaways: FDIC; fiscal reform; economic recovery. Explanation: The New Deal strengthened federal responsibilities and expanded federal spending."
+    },
+    {
+      "id": "edu_0187",
+      "task_type": "audio_evaluation",
+      "exact_match": true,
+      "combined_vs_split_token_f1": 1.0,
+      "encoder_hidden_max_abs_diff": 0.0,
+      "decoder_logits_max_abs_diff": 0.0,
+      "combined_latency_ms": 1672.63,
+      "split_encoder_latency_ms": 48.45,
+      "split_decoder_latency_ms": 6530.53,
+      "split_total_latency_ms": 6578.98,
+      "combined_output": "Assessment: Correct Feedback: Great explanation! Carbon dioxide releases oxygen and releases oxygen into the air. Key Concept: Oxygen release is a key step in photosynthesis.",
+      "split_output": "Assessment: Correct Feedback: Great explanation! Carbon dioxide releases oxygen and releases oxygen into the air. Key Concept: Oxygen release is a key step in photosynthesis."
+    },
+    {
+      "id": "edu_0460",
+      "task_type": "knowledge_gap_identification",
+      "exact_match": true,
+      "combined_vs_split_token_f1": 1.0,
+      "encoder_hidden_max_abs_diff": 0.0,
+      "decoder_logits_max_abs_diff": 0.0,
+      "combined_latency_ms": 1982.38,
+      "split_encoder_latency_ms": 25.2,
+      "split_decoder_latency_ms": 3203.56,
+      "split_total_latency_ms": 3228.76,
+      "combined_output": "Missing Concepts: Coefficient balance and inverse coefficients Misconceptions: Concluding chemical imbalances Next Steps: Calculate the coefficients of a chemical change and a coefficient change.",
+      "split_output": "Missing Concepts: Coefficient balance and inverse coefficients Misconceptions: Concluding chemical imbalances Next Steps: Calculate the coefficients of a chemical change and a coefficient change."
+    },
+    {
+      "id": "edu_0088",
+      "task_type": "text_tutoring",
+      "exact_match": true,
+      "combined_vs_split_token_f1": 1.0,
+      "encoder_hidden_max_abs_diff": 0.0,
+      "decoder_logits_max_abs_diff": 0.0,
+      "combined_latency_ms": 3808.18,
+      "split_encoder_latency_ms": 22.39,
+      "split_decoder_latency_ms": 14999.83,
+      "split_total_latency_ms": 15022.23,
+      "combined_output": "The thermohaline circulates through the sphere, forming a thermally conductive layer, and releasing heat. Its role in global temperature transport is regulated by the helium atom, which forms a kinetically conductive particle. Key takeaway: a thermohalite molecule is a non-thermal molecule.",
+      "split_output": "The thermohaline circulates through the sphere, forming a thermally conductive layer, and releasing heat. Its role in global temperature transport is regulated by the helium atom, which forms a kinetically conductive particle. Key takeaway: a thermohalite molecule is a non-thermal molecule."
+    },
+    {
+      "id": "edu_0425",
+      "task_type": "mock_test_generation",
+      "exact_match": true,
+      "combined_vs_split_token_f1": 1.0,
+      "encoder_hidden_max_abs_diff": 0.0,
+      "decoder_logits_max_abs_diff": 0.0,
+      "combined_latency_ms": 3471.72,
+      "split_encoder_latency_ms": 86.01,
+      "split_decoder_latency_ms": 17668.91,
+      "split_total_latency_ms": 17754.93,
+      "combined_output": "Q1: What is the Climax number of elements? A) The clmax B) The Clmax D) The Tlmax Answer: B Explanation: Climins are the key elements of a story.",
+      "split_output": "Q1: What is the Climax number of elements? A) The clmax B) The Clmax D) The Tlmax Answer: B Explanation: Climins are the key elements of a story."
+    },
+    {
+      "id": "edu_0247",
+      "task_type": "video_analysis",
+      "exact_match": true,
+      "combined_vs_split_token_f1": 1.0,
+      "encoder_hidden_max_abs_diff": 0.0,
+      "decoder_logits_max_abs_diff": 0.0,
+      "combined_latency_ms": 3942.09,
+      "split_encoder_latency_ms": 202.98,
+      "split_decoder_latency_ms": 6322.09,
+      "split_total_latency_ms": 6525.07,
+      "combined_output": "Summary: Side bands appear and widen when the slit narrows. Key Concepts: Slit; slender slight; dimmer side bands. Explanation: The sliding band is asymmetrical and symmetrical.",
+      "split_output": "Summary: Side bands appear and widen when the slit narrows. Key Concepts: Slit; slender slight; dimmer side bands. Explanation: The sliding band is asymmetrical and symmetrical."
+    },
+    {
+      "id": "edu_0119",
+      "task_type": "image_analysis",
+      "exact_match": true,
+      "combined_vs_split_token_f1": 1.0,
+      "encoder_hidden_max_abs_diff": 0.0,
+      "decoder_logits_max_abs_diff": 0.0,
+      "combined_latency_ms": 1562.29,
+      "split_encoder_latency_ms": 43.82,
+      "split_decoder_latency_ms": 2795.32,
+      "split_total_latency_ms": 2839.14,
+      "combined_output": "The swinging pendulum moves back and forth along an arc, causing the swing to move back and forward.",
+      "split_output": "The swinging pendulum moves back and forth along an arc, causing the swing to move back and forward."
+    }
+  ]
+}

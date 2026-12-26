@@ -1,0 +1,221 @@
+{
+  "device": "mps",
+  "test_examples": 50,
+  "base_model": "google/flan-t5-small",
+  "adapter_dir": "/Users/ajiteshkaran/Generative AI/AI_T/models/flan_t5_lora",
+  "base_metrics": {
+    "overall": {
+      "rouge1": 0.1215,
+      "rouge2": 0.0275,
+      "rougeL": 0.0953,
+      "token_f1": 0.1149,
+      "format_compliance": 0.3267,
+      "avg_words": 9.48
+    },
+    "by_task": {
+      "audio_evaluation": {
+        "rouge1": 0.183,
+        "rouge2": 0.0607,
+        "rougeL": 0.1392,
+        "token_f1": 0.183,
+        "format_compliance": 0.0,
+        "count": 7
+      },
+      "document_analysis": {
+        "rouge1": 0.2547,
+        "rouge2": 0.061,
+        "rougeL": 0.1631,
+        "token_f1": 0.2269,
+        "format_compliance": 0.0,
+        "count": 7
+      },
+      "image_analysis": {
+        "rouge1": 0.1744,
+        "rouge2": 0.0276,
+        "rougeL": 0.1516,
+        "token_f1": 0.1654,
+        "format_compliance": 1.0,
+        "count": 6
+      },
+      "knowledge_gap_identification": {
+        "rouge1": 0.0155,
+        "rouge2": 0.0,
+        "rougeL": 0.0155,
+        "token_f1": 0.0155,
+        "format_compliance": 0.0476,
+        "count": 7
+      },
+      "mock_test_generation": {
+        "rouge1": 0.0408,
+        "rouge2": 0.0,
+        "rougeL": 0.0408,
+        "token_f1": 0.0408,
+        "format_compliance": 0.0,
+        "count": 7
+      },
+      "text_tutoring": {
+        "rouge1": 0.1524,
+        "rouge2": 0.036,
+        "rougeL": 0.1299,
+        "token_f1": 0.1445,
+        "format_compliance": 1.0,
+        "count": 10
+      },
+      "video_analysis": {
+        "rouge1": 0.0078,
+        "rouge2": 0.0,
+        "rougeL": 0.0078,
+        "token_f1": 0.0078,
+        "format_compliance": 0.0,
+        "count": 6
+      }
+    }
+  },
+  "lora_metrics": {
+    "overall": {
+      "rouge1": 0.3222,
+      "rouge2": 0.0939,
+      "rougeL": 0.253,
+      "token_f1": 0.3006,
+      "format_compliance": 0.9933,
+      "avg_words": 30.36
+    },
+    "by_task": {
+      "audio_evaluation": {
+        "rouge1": 0.4628,
+        "rouge2": 0.2158,
+        "rougeL": 0.3846,
+        "token_f1": 0.4456,
+        "format_compliance": 1.0,
+        "count": 7
+      },
+      "document_analysis": {
+        "rouge1": 0.314,
+        "rouge2": 0.0749,
+        "rougeL": 0.2418,
+        "token_f1": 0.2878,
+        "format_compliance": 1.0,
+        "count": 7
+      },
+      "image_analysis": {
+        "rouge1": 0.2124,
+        "rouge2": 0.0215,
+        "rougeL": 0.1595,
+        "token_f1": 0.1996,
+        "format_compliance": 1.0,
+        "count": 6
+      },
+      "knowledge_gap_identification": {
+        "rouge1": 0.4294,
+        "rouge2": 0.1166,
+        "rougeL": 0.2953,
+        "token_f1": 0.3867,
+        "format_compliance": 0.9524,
+        "count": 7
+      },
+      "mock_test_generation": {
+        "rouge1": 0.3454,
+        "rouge2": 0.0942,
+        "rougeL": 0.2822,
+        "token_f1": 0.3356,
+        "format_compliance": 1.0,
+        "count": 7
+      },
+      "text_tutoring": {
+        "rouge1": 0.2277,
+        "rouge2": 0.0727,
+        "rougeL": 0.1824,
+        "token_f1": 0.2126,
+        "format_compliance": 1.0,
+        "count": 10
+      },
+      "video_analysis": {
+        "rouge1": 0.2826,
+        "rouge2": 0.0552,
+        "rougeL": 0.2406,
+        "token_f1": 0.2532,
+        "format_compliance": 1.0,
+        "count": 6
+      }
+    }
+  },
+  "deltas": {
+    "rouge1": 0.2007,
+    "rouge2": 0.0664,
+    "rougeL": 0.1577,
+    "token_f1": 0.1857,
+    "format_compliance": 0.6666
+  },
+  "sample_comparisons": [
+    {
+      "id": "edu_0343",
+      "task_type": "document_analysis",
+      "difficulty": "intermediate",
+      "subject": "History",
+      "input_text": "[Task: Document Analysis | Level: intermediate]\nDocument Excerpt: The New Deal expanded federal economic intervention in the 1930s through bank deposit insurance (FDIC), public works employment, and Social Security.\nQuestion: How did the New Deal reshape U.S. federal responsibilities?\nRespond using this format:\nSummary: <clear summary>\nKey Takeaways: <core points>\nExplanation: <conceptual explanation>",
+      "reference": "Summary: It created lasting financial safeguards and social safety nets against depression-era collapse.\nKey Takeaways: Banking regulation; federal jobs programs; Social Security insurance.\nExplanation: Citizens increasingly expected federal stabilization during severe economic crises.",
+      "base_prediction": "The New Deal expanded federal economic intervention in the 1930s through bank deposit insurance (FDIC), public works employment, and Social Security.",
+      "lora_prediction": "Summary: The New Deal reshaped federal responsibilities and reformed social security. Key Takeaways: FDIC; Federal credit; Social Security. Explanation: Federal credit unions restructured federal spending and strengthened public jobs."
+    },
+    {
+      "id": "edu_0187",
+      "task_type": "audio_evaluation",
+      "difficulty": "beginner",
+      "subject": "Biology",
+      "input_text": "[Task: Audio Answer Evaluation | Level: beginner]\nQuestion: What gas do plants take in and what gas do they release during photosynthesis?\nExpected Key Points: Take in carbon dioxide (CO2) and release oxygen (O2).\nStudent Spoken Answer: Plants breathe in carbon dioxide and release oxygen into the air.\nEvaluate the answer using this format:\nAssessment: <Correct | Partially Correct | Needs Improvement>\nFeedback: <constructive explanation>\nKey Concept: <core takeaway>",
+      "reference": "Assessment: Correct\nFeedback: Right! Plants absorb carbon dioxide for sugar synthesis and release oxygen as a byproduct.\nKey Concept: Photosynthesis consumes CO2 and releases O2.",
+      "base_prediction": "Correct | Partially Correct | Needs Improvement>",
+      "lora_prediction": "Assessment: Correct Feedback: Great explanation! Carbon dioxide releases oxygen into the air and releases oxygen. Key Concept: Oxygen releases carbon dioxide and oxygen in photosynthesis."
+    },
+    {
+      "id": "edu_0460",
+      "task_type": "knowledge_gap_identification",
+      "difficulty": "beginner",
+      "subject": "Chemistry",
+      "input_text": "[Task: Knowledge Gap Identification | Level: beginner]\nTopic: Chemical Equations\nReference Concept: Balance by adjusting coefficients (2H2 + O2 -> 2H2O), never by changing chemical subscripts.\nStudent Response: To balance H2 + O2 -> H2O, change H2O to H2O2.\nIdentify learning gaps using this exact format:\nMissing Concepts: <missing ideas or None>\nMisconceptions: <incorrect beliefs or None>\nNext Steps: <targeted study recommendation>",
+      "reference": "Missing Concepts: Fixed molecular formulas vs stoichiometric coefficients\nMisconceptions: Altering subscripts, which changes the chemical identity of the product\nNext Steps: Practice atom-counting tables while keeping formulas locked.",
+      "base_prediction": "Misconceptions: targeted study recommendation>",
+      "lora_prediction": "Missing Concepts: Coefficients and coefficients imbalance Misconceptions: Changing chemical subscripts and adjusting chemical coefficients Next Steps: Analyze the coefficients of a chemical equation and change the coefficient to H2O."
+    },
+    {
+      "id": "edu_0088",
+      "task_type": "text_tutoring",
+      "difficulty": "advanced",
+      "subject": "Earth Science",
+      "input_text": "[Task: Text Tutoring | Level: advanced]\nSubject: Earth Science\nExplain the concept and answer the student's question clearly for a advanced learner.\nQuestion: Explain thermohaline circulation and its role in global heat transport.",
+      "reference": "Cold, salty, high-density water sinks in the North Atlantic and Southern Ocean, driving a deep global conveyor belt that slowly returns warm surface waters poleward. Melting freshwater ice can lower surface salinity and slow sinking, altering regional climates. Key takeaway: temperature and salinity gradients power deep ocean overturning.",
+      "base_prediction": "Explain the role of thermohaline in global heat transport.",
+      "lora_prediction": "The thermohaline circulates through a stomata, forming a thermally conductive layer, releasing a heat-resistance layer. The kinetic energy of a thermohalite is regulated by a temperature gradient. Key takeaway: a high temperature gradient creates a low temperature gradient; a higher temperature gradient produces a lower temperature."
+    },
+    {
+      "id": "edu_0425",
+      "task_type": "mock_test_generation",
+      "difficulty": "beginner",
+      "subject": "Literature & Writing",
+      "input_text": "[Task: Mock Test Generation | Level: beginner]\nTopic: Story Elements\nFocus Subtopic: Climax\nNumber of Questions: 1\nGenerate multiple-choice questions using this exact format:\nQ1: <question>\nA) <option>\nB) <option>\nC) <option>\nD) <option>\nAnswer: <A|B|C|D>\nExplanation: <why the answer is correct>",
+      "reference": "Q1: In a story's plot structure, what is the climax?\nA) The opening introduction of characters\nB) The turning point of highest tension\nC) The list of chapters\nD) The final bibliography\nAnswer: B\nExplanation: The climax is the peak moment of conflict that determines how the central problem resolves.",
+      "base_prediction": "A",
+      "lora_prediction": "Q1: What does Climax mean? A) It is a logical statement B) It has a number of key elements C) Its key elements D) None Answer: B Explanation: Climin is the key element in a story."
+    },
+    {
+      "id": "edu_0247",
+      "task_type": "video_analysis",
+      "difficulty": "advanced",
+      "subject": "Physics",
+      "input_text": "[Task: Video Analysis | Level: advanced]\nFrame Observations: Frame 1: a laser pointer aimed at a narrow vertical slit | Frame 2: bright central spot and dimmer side bands on a wall | Frame 3: bands spreading wider when the slit narrows\nFocus: Why do side bands appear and widen?\nRespond using this format:\nSummary: <concise overview>\nKey Concepts: <main educational topics>\nExplanation: <level-appropriate teaching note>",
+      "reference": "Summary: Laser light diffracts through a narrow slit, producing an interference pattern that widens as slit width shrinks.\nKey Concepts: Single-slit diffraction; wave interference; inverse width scaling.\nExplanation: Wavelets from across the slit interfere constructively and destructively along angle theta.",
+      "base_prediction": "[Task: Video Analysis | Level: Advanced]",
+      "lora_prediction": "Summary: A laser pointer aims at a narrow vertical slit and dimmer side bands on a wall. Key Concepts: Slit; sludge; descent side bands. Explanation: Side bands appear and widen when the band is dubbed."
+    },
+    {
+      "id": "edu_0119",
+      "task_type": "image_analysis",
+      "difficulty": "intermediate",
+      "subject": "Physics",
+      "input_text": "[Task: Image Analysis | Level: intermediate]\nVisual Description: a swinging pendulum moving back and forth along an arc\nStudent Question: How does energy transform during the swing?\nProvide a clear educational explanation based on the visual description.",
+      "reference": "At the highest endpoints, energy is maximum gravitational potential energy; at the bottom center, potential energy converts into maximum kinetic energy, conserving total mechanical energy.",
+      "base_prediction": "A swinging pendulum moves back and forth along an arc.",
+      "lora_prediction": "A swinging pendulum moves back and forth along an arc to form a swing, causing the swing to move forward and forth."
+    }
+  ]
+}

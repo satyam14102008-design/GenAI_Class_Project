@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+.venv-wsl/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Training Checkpoints & Large Model Weights (>100 MB exceeds GitHub limit)
+models/checkpoints/
+models/encoder/model.safetensors
+models/decoder/model.safetensors
+models/bert_encoder_tutor/model.safetensors
+models/gpt2_decoder_tutor/model.safetensors
+models/encoder_finetuned/
+models/decoder_finetuned/
+models/encoder_joint/
+models/decoder_joint/
+*.ckpt
+.DS_Store
+
+# Runtime Encoded Representations & Large Artifacts
+artifacts/representations/
+artifacts/encoder/frozen_representations/
+artifacts/decoder/frozen_representations/
+artifacts/encoder/best_checkpoint/
+artifacts/decoder/best_checkpoint/
+
+# Temporary Uploads & Logs
+tmp/
+logs/
+*.log

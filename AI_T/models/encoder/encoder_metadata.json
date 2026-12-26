@@ -1,0 +1,27 @@
+{
+  "base_model": "google/flan-t5-small",
+  "lora_merged": true,
+  "lora_adapter_path": "C:\\Users\\satya\\Downloads\\AI_T\\AI_T\\models\\flan_t5_lora",
+  "weight_source": "google/flan-t5-small + merged LoRA (flan_t5_lora)",
+  "exported_at": "2026-12-23T16:58:46.458831+00:00",
+  "version": "2.0.0",
+  "tokenizer_name": "google/flan-t5-small",
+  "shared_embeddings_tied_to_lm_head": false,
+  "scale_decoder_outputs": false,
+  "compatible_d_model": 512,
+  "compatible_vocab_size": 32128,
+  "component": "encoder",
+  "architecture": "IndependentT5Encoder",
+  "d_model": 512,
+  "num_layers": 8,
+  "vocab_size": 32128,
+  "pad_token_id": 0,
+  "eos_token_id": 1,
+  "parameter_summary": {
+    "total_params": 35332800,
+    "trainable_params": 35332800,
+    "frozen_params": 0
+  },
+  "has_decoder_weights": false,
+  "has_lm_head": false
+}

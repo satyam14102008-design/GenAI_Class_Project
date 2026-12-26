@@ -1,0 +1,60 @@
+{
+  "model_name": "Fine-Tuned BERT Encoder (AI Tutor)",
+  "base_model": "bert-base-uncased",
+  "device": "cuda",
+  "epochs": 4,
+  "train_sentences": 957,
+  "val_sentences": 123,
+  "best_val_loss": 2.7377,
+  "elapsed_sec": 561.24,
+  "output_dir": "C:\\Users\\satya\\Downloads\\AI_T\\AI_T\\models\\bert_encoder_tutor",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.2974,
+      "val_loss": 3.2061,
+      "val_perplexity": 24.68
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.9521,
+      "val_loss": 2.7377,
+      "val_perplexity": 15.45
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.752,
+      "val_loss": 3.0218,
+      "val_perplexity": 20.53
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.791,
+      "val_loss": 2.803,
+      "val_perplexity": 16.49
+    }
+  ],
+  "sample_predictions": {
+    "Photosynthesis converts [MASK] into glucose.": [
+      "water",
+      "oxygen",
+      "carbon",
+      "methane",
+      "nitrogen"
+    ],
+    "Gravity pulls objects with [MASK] toward each other.": [
+      "momentum",
+      "speed",
+      "energy",
+      "force",
+      "mass"
+    ],
+    "Birds can [MASK] in the sky.": [
+      "perch",
+      "fly",
+      "sing",
+      "call",
+      "appear"
+    ]
+  }
+}

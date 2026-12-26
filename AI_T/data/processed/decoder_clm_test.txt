@@ -1,0 +1,358 @@
+The New Deal expanded federal economic intervention in the 1930s through bank deposit insurance (FDIC), public works employment, and Social Security.
+
+<|endoftext|>
+
+Question: How did the New Deal reshape U.S. federal responsibilities?
+Answer: It created lasting financial safeguards and social safety nets against depression-era collapse. Banking regulation; federal jobs programs; Social Security insurance. Citizens increasingly expected federal stabilization during severe economic crises.
+
+<|endoftext|>
+
+Question: What gas do plants take in and what gas do they release during photosynthesis?
+Answer: Take in carbon dioxide (CO2) and release oxygen (O2). Photosynthesis consumes CO2 and releases O2.
+
+<|endoftext|>
+
+Chemical Equations: Balance by adjusting coefficients (2H2 + O2 -> 2H2O), never by changing chemical subscripts.
+
+<|endoftext|>
+
+Balance by adjusting coefficients (2H2 + O2 -> 2H2O), never by changing chemical subscripts. Practice atom-counting tables while keeping formulas locked.
+
+<|endoftext|>
+
+Question: Why does ocean acidification threaten coral reefs?
+Answer: Lower pH reduces carbonate ions needed to build calcium carbonate skeletons. Excess CO2 shifts marine carbonate equilibrium.
+
+<|endoftext|>
+
+Question: Explain thermohaline circulation and its role in global heat transport.
+Answer: Cold, salty, high-density water sinks in the North Atlantic and Southern Ocean, driving a deep global conveyor belt that slowly returns warm surface waters poleward. Melting freshwater ice can lower surface salinity and slow sinking, altering regional climates. Key takeaway: temperature and salinity gradients power deep ocean overturning.
+
+<|endoftext|>
+
+Cold, salty, high-density water sinks in the North Atlantic and Southern Ocean, driving a deep global conveyor belt that slowly returns warm surface waters poleward. Melting freshwater ice can lower surface salinity and slow sinking, altering regional climates. Key takeaway: temperature and salinity gradients power deep ocean overturning.
+
+<|endoftext|>
+
+Question: In a story's plot structure, what is the climax?
+Answer: The climax is the peak moment of conflict that determines how the central problem resolves.
+
+<|endoftext|>
+
+The climax is the peak moment of conflict that determines how the central problem resolves.
+
+<|endoftext|>
+
+Algebraic Expansion: (x + 3)^2 = (x + 3)(x + 3) = x^2 + 6x + 9.
+
+<|endoftext|>
+
+(x + 3)^2 = (x + 3)(x + 3) = x^2 + 6x + 9. Expand (x + 3)(x + 3) using the FOIL or area-box method.
+
+<|endoftext|>
+
+Question: What is the water cycle?
+Answer: The water cycle describes how water continuously moves between Earth's surface and atmosphere through evaporation, condensation into clouds, precipitation as rain or snow, and collection in rivers and oceans. Key takeaway: solar energy and gravity keep water circulating globally.
+
+<|endoftext|>
+
+The water cycle describes how water continuously moves between Earth's surface and atmosphere through evaporation, condensation into clouds, precipitation as rain or snow, and collection in rivers and oceans. Key takeaway: solar energy and gravity keep water circulating globally.
+
+<|endoftext|>
+
+Cold War Decolonization: Many independence struggles involved prolonged wars, and both superpowers intervened to sway newly independent states.
+
+<|endoftext|>
+
+Many independence struggles involved prolonged wars, and both superpowers intervened to sway newly independent states. Compare Indian independence, Algerian War, and the Bandung Non-Aligned Conference.
+
+<|endoftext|>
+
+Question: How do radiometric dating and half-lives determine absolute rock ages?
+Answer: Unstable parent isotopes decay to stable daughter isotopes at a constant exponential rate characterized by half-life t_{1/2}. Measuring the parent-to-daughter ratio in closed mineral crystals like zircon lets geologists calculate elapsed time since crystallization. Key takeaway: radioactive decay provides an atomic clock unaffected by surface temperature.
+
+<|endoftext|>
+
+Unstable parent isotopes decay to stable daughter isotopes at a constant exponential rate characterized by half-life t_{1/2}. Measuring the parent-to-daughter ratio in closed mineral crystals like zircon lets geologists calculate elapsed time since crystallization. Key takeaway: radioactive decay provides an atomic clock unaffected by surface temperature.
+
+<|endoftext|>
+
+Laser light diffracts through a narrow slit, producing an interference pattern that widens as slit width shrinks. Single-slit diffraction; wave interference; inverse width scaling. Wavelets from across the slit interfere constructively and destructively along angle theta.
+
+<|endoftext|>
+
+Question: What is the difference between a physical change and a chemical change?
+Answer: A physical change alters appearance or state—like ice melting into water—without forming a new substance. A chemical change rearranges atoms to create new substances with different properties, like iron rusting. Key takeaway: new chemical bonds signal a chemical change.
+
+<|endoftext|>
+
+A physical change alters appearance or state—like ice melting into water—without forming a new substance. A chemical change rearranges atoms to create new substances with different properties, like iron rusting. Key takeaway: new chemical bonds signal a chemical change.
+
+<|endoftext|>
+
+In superconductors below critical temperature T_c, electrons form Cooper pairs mediated by lattice phonons, condensing into a macroscopic quantum state with zero DC resistance.
+
+<|endoftext|>
+
+Question: What enables zero resistance in conventional superconductors?
+Answer: Phonon-mediated Cooper pairing allows electrons to move coherently without scattering off lattice defects. Critical temperature T_c; Cooper pairs; macroscopic quantum coherence. Energy gaps prevent small thermal excitations from breaking pairs and dissipating energy.
+
+<|endoftext|>
+
+Question: What usually results when the government sets a binding price ceiling below equilibrium?
+Answer: Artificially low prices attract more buyers while discouraging sellers, creating a shortage.
+
+<|endoftext|>
+
+Artificially low prices attract more buyers while discouraging sellers, creating a shortage.
+
+<|endoftext|>
+
+Metal reacting with acid releases hydrogen gas bubbles, confirmed by a characteristic pop test. Single-displacement reaction; hydrogen gas; combustion test. Active metals displace H+ ions from acid to form H2 gas.
+
+<|endoftext|>
+
+K-Means Clustering: K-Means is unsupervised clustering that groups unlabeled points by distance to k centroids.
+
+<|endoftext|>
+
+K-Means is unsupervised clustering that groups unlabeled points by distance to k centroids. Practice distinguishing clustering, regression, and classification datasets.
+
+<|endoftext|>
+
+Derivatives: Zero derivative indicates a critical point, which can be a local max, local min, or inflection point.
+
+<|endoftext|>
+
+Zero derivative indicates a critical point, which can be a local max, local min, or inflection point. Test f(x) = x^3 and f(x) = x^2 at x = 0 to see non-maximum stationary points.
+
+<|endoftext|>
+
+Question: What happens during transcription and translation in gene expression?
+Answer: During transcription in the nucleus, RNA polymerase copies a DNA gene into messenger RNA (mRNA). During translation at ribosomes, tRNA molecules match mRNA codons to assemble amino acids into a polypeptide chain. Key takeaway: genetic information flows from DNA to mRNA to protein.
+
+<|endoftext|>
+
+During transcription in the nucleus, RNA polymerase copies a DNA gene into messenger RNA (mRNA). During translation at ribosomes, tRNA molecules match mRNA codons to assemble amino acids into a polypeptide chain. Key takeaway: genetic information flows from DNA to mRNA to protein.
+
+<|endoftext|>
+
+Earth's Interior: The mantle is mostly solid rock that flows slowly; magma forms only in localized melting zones.
+
+<|endoftext|>
+
+The mantle is mostly solid rock that flows slowly; magma forms only in localized melting zones. Review why seismic S-waves pass through the solid mantle.
+
+<|endoftext|>
+
+Question: What happens to equilibrium price if demand increases while supply stays fixed?
+Answer: Equilibrium price and quantity both rise. Higher demand bids up prices under fixed supply.
+
+<|endoftext|>
+
+HTTP is stateless, meaning each request is handled independently. Web applications use cookies or signed tokens like JWTs to maintain user sessions across requests.
+
+<|endoftext|>
+
+Question: Why do web apps need cookies or tokens?
+Answer: Because HTTP retains no memory between requests, apps attach cookies or tokens to identify returning users. Stateless protocol; session cookies; signed tokens (JWTs). Sending a session ID or token with each request lets the server verify identity without storing connection state.
+
+<|endoftext|>
+
+Question: Whose 1946 'Long Telegram' and 1947 'X' article articulated the U.S. containment doctrine?
+Answer: Diplomat George Kennan argued for firm, patient containment of Soviet geopolitical expansion.
+
+<|endoftext|>
+
+Diplomat George Kennan argued for firm, patient containment of Soviet geopolitical expansion.
+
+<|endoftext|>
+
+The video demonstrates a sorting algorithm comparing and swapping neighboring elements step by step until sorted. Bubble sort; pairwise comparison; adjacent swaps. Repeated passes bubble larger numbers to the right until no swaps remain.
+
+<|endoftext|>
+
+Foreshadowing drops subtle hints early in a story—like an ominous storm or locked box—to prepare readers for major events later.
+
+<|endoftext|>
+
+Question: Why do writers include foreshadowing?
+Answer: Foreshadowing builds suspense and makes dramatic twists feel earned rather than random. Early clues; reader anticipation; structural unity. Hints reward attentive readers and tie ending payoffs back to early chapters.
+
+<|endoftext|>
+
+Question: What is a primary key in a relational database?
+Answer: A unique, non-null identifier for each row in a table. Entity integrity requires unique, non-null primary keys.
+
+<|endoftext|>
+
+Question: Two angles of a triangle measure 50 degrees and 60 degrees. What is the third angle?
+Answer: Interior angles of a triangle sum to 180 degrees, so 180 - 50 - 60 = 70 degrees.
+
+<|endoftext|>
+
+Interior angles of a triangle sum to 180 degrees, so 180 - 50 - 60 = 70 degrees.
+
+<|endoftext|>
+
+Question: How do helper T cells coordinate adaptive immunity?
+Answer: Secrete cytokines to activate B cells and cytotoxic T cells upon antigen presentation. CD4+ helper T cells amplify both humoral and cellular immunity.
+
+<|endoftext|>
+
+Two equal-mass carts undergo an elastic collision, exchanging velocities while conserving momentum and energy. Conservation of momentum; elastic collision; equal-mass exchange. With zero external horizontal force, total momentum remains constant before and after impact.
+
+<|endoftext|>
+
+Question: How does energy transform during the swing?
+Answer: At the highest endpoints, energy is maximum gravitational potential energy; at the bottom center, potential energy converts into maximum kinetic energy, conserving total mechanical energy.
+
+<|endoftext|>
+
+Question: What motivated 15th-century Portuguese voyages around Africa?
+Answer: Bypassing Mediterranean intermediaries offered direct maritime access to lucrative Indian Ocean spice trade.
+
+<|endoftext|>
+
+Bypassing Mediterranean intermediaries offered direct maritime access to lucrative Indian Ocean spice trade.
+
+<|endoftext|>
+
+Question: How is income inequality read from this Lorenz curve?
+Answer: The 45-degree line represents perfect equality; the farther the Lorenz curve bows below it, the larger the Gini coefficient and income inequality.
+
+<|endoftext|>
+
+Convolutional filters slide over pixels to extract spatial edges and textures before classification. Convolution kernel; feature maps; CNN hierarchy. Early filters detect edges while deeper layers combine shapes into object parts.
+
+<|endoftext|>
+
+Linear Algebra: Matrix inverse reverses product order: (AB)^(-1) = B^(-1) A^(-1).
+
+<|endoftext|>
+
+Matrix inverse reverses product order: (AB)^(-1) = B^(-1) A^(-1). Verify (AB)(B^-1 A^-1) = I using 2x2 non-commuting matrices.
+
+<|endoftext|>
+
+Question: What is photosynthesis and where does it happen?
+Answer: Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide inside chloroplasts to make glucose (sugar) and release oxygen. Key takeaway: chlorophyll captures light energy to build food from air and water.
+
+<|endoftext|>
+
+Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide inside chloroplasts to make glucose (sugar) and release oxygen. Key takeaway: chlorophyll captures light energy to build food from air and water.
+
+<|endoftext|>
+
+Question: How do Antarctic ice cores record ancient atmospheric greenhouse gas levels?
+Answer: Bubbles sealed in deep ice preserve direct samples of past air spanning hundreds of thousands of years.
+
+<|endoftext|>
+
+Bubbles sealed in deep ice preserve direct samples of past air spanning hundreds of thousands of years.
+
+<|endoftext|>
+
+Decision trees split data step by step using simple feature questions (such as 'age > 30?') until leaves contain mostly one target class.
+
+<|endoftext|>
+
+Question: Why are decision trees easy to explain to stakeholders?
+Answer: Decision trees make predictions via transparent if-then feature rules. Hierarchical splits; interpretable paths; handles mixed data. Anyone can trace a prediction from root to leaf to see which conditions triggered the outcome.
+
+<|endoftext|>
+
+Question: Which action is an example of expansionary fiscal policy during a recession?
+Answer: Higher government spending injects aggregate demand into the economy to offset recessionary slack.
+
+<|endoftext|>
+
+Higher government spending injects aggregate demand into the economy to offset recessionary slack.
+
+<|endoftext|>
+
+Question: Explain what this diagram shows.
+Answer: This depicts a binary tree, where each node has at most two children (left and right). In a binary search tree, smaller keys go left and larger keys go right for fast O(log n) lookup.
+
+<|endoftext|>
+
+Question: Explain how negative feedback regulates blood glucose via insulin and glucagon.
+Answer: When blood glucose rises after a meal, pancreatic beta cells secrete insulin, triggering muscle and liver cells to absorb glucose and store glycogen. When glucose drops, alpha cells release glucagon to stimulate glycogen breakdown, restoring homeostasis around ~90 mg/dL. Key takeaway: antagonistic hormones stabilize physiological variables.
+
+<|endoftext|>
+
+When blood glucose rises after a meal, pancreatic beta cells secrete insulin, triggering muscle and liver cells to absorb glucose and store glycogen. When glucose drops, alpha cells release glucagon to stimulate glycogen breakdown, restoring homeostasis around ~90 mg/dL. Key takeaway: antagonistic hormones stabilize physiological variables.
+
+<|endoftext|>
+
+Question: How did the Silk Road function as more than a trade route?
+Answer: Beyond carrying silk, spices, and precious metals between East Asia and the Mediterranean, Silk Road oasis cities facilitated cultural exchange, spreading Buddhism, Islam, papermaking, and mathematical ideas across continents. Key takeaway: trade corridors also act as networks of technological and cultural diffusion.
+
+<|endoftext|>
+
+Beyond carrying silk, spices, and precious metals between East Asia and the Mediterranean, Silk Road oasis cities facilitated cultural exchange, spreading Buddhism, Islam, papermaking, and mathematical ideas across continents. Key takeaway: trade corridors also act as networks of technological and cultural diffusion.
+
+<|endoftext|>
+
+Question: Why was discovering this artifact crucial to archaeology?
+Answer: The Rosetta Stone carried the same royal decree in hieroglyphs, Demotic, and Ancient Greek, enabling Champollion to decipher Egyptian hieroglyphics.
+
+<|endoftext|>
+
+Percentages express ratios out of 100. To find 20% of a number, multiply it by 0.20 or divide it by 5.
+
+<|endoftext|>
+
+Question: How do you calculate a percentage quickly?
+Answer: A percentage represents parts per hundred and converts directly to a decimal multiplier. Percent means per 100; convert to decimal; multiply by the base amount. Converting 20% to 0.20 lets you compute 20% of 50 as 0.20 * 50 = 10.
+
+<|endoftext|>
+
+Question: What is the area of a triangle with base 6 and height 4?
+Answer: 1/2 * base * height = 12. Triangle area equals half of base times height.
+
+<|endoftext|>
+
+Question: What does the slope of a line measure?
+Answer: Rise over run, or change in y divided by change in x. Slope equals Delta y / Delta x.
+
+<|endoftext|>
+
+A spinning wheel suspended by one end precesses horizontally instead of tipping straight down. Angular momentum; torque; gyroscopic precession. Gravity exerts a horizontal torque that changes the direction of angular momentum smoothly.
+
+<|endoftext|>
+
+Question: What does the intersection point mean?
+Answer: The intersection of Supply (S) and Demand (D) marks market equilibrium, where quantity supplied equals quantity demanded at the market-clearing price.
+
+<|endoftext|>
+
+The lac operon in E. coli combines negative control by the lac repressor (inactivated by allolactose) and positive control by CAP-cAMP when glucose is scarce.
+
+<|endoftext|>
+
+Question: When is lac operon transcription maximally activated?
+Answer: Bacteria transcribe lactose-digesting genes strongly only when lactose is present and glucose is absent. Dual regulation; allolactose removes repressor; low glucose raises cAMP-CAP. Dual logic prevents wasting energy making lactose enzymes while preferred glucose is available.
+
+<|endoftext|>
+
+Question: Why are logarithms the inverse of exponentials?
+Answer: If b^y = x (for base b > 0, b != 1), then log_b(x) = y. A logarithm answers 'what exponent on base b produces x?', undoing exponentiation and turning multiplication into addition. Key takeaway: log_b(b^k) = k.
+
+<|endoftext|>
+
+If b^y = x (for base b > 0, b != 1), then log_b(x) = y. A logarithm answers 'what exponent on base b produces x?', undoing exponentiation and turning multiplication into addition. Key takeaway: log_b(b^k) = k.
+
+<|endoftext|>
+
+Question: What data structure does this look like?
+Answer: This represents a singly linked list or linear flowchart, where each node points to the next item in sequence. Key idea: elements are visited step by step in order.
+
+<|endoftext|>
+
+Question: How do supply and demand determine market price?
+Answer: Demand shows how much buyers want at each price, and supply shows how much sellers offer. Where the two curves meet (equilibrium), quantity demanded equals quantity supplied, setting the market-clearing price. Key takeaway: shortages push prices up; surpluses push prices down.
+
+<|endoftext|>
+
+Demand shows how much buyers want at each price, and supply shows how much sellers offer. Where the two curves meet (equilibrium), quantity demanded equals quantity supplied, setting the market-clearing price. Key takeaway: shortages push prices up; surpluses push prices down.

@@ -1,0 +1,358 @@
+Question: Which process turns rising water vapor into tiny cloud droplets?
+Answer: As moist air rises and cools, water vapor condenses onto aerosol particles to form clouds.
+
+<|endoftext|>
+
+As moist air rises and cools, water vapor condenses onto aerosol particles to form clouds.
+
+<|endoftext|>
+
+States of Matter: Boiling is a physical phase change overcoming intermolecular hydrogen bonds; H2O molecules stay intact.
+
+<|endoftext|>
+
+Boiling is a physical phase change overcoming intermolecular hydrogen bonds; H2O molecules stay intact. Compare energy needed to boil water versus electrolyzing H2O into H2 and O2.
+
+<|endoftext|>
+
+Question: Why does the meter needle deflect only while the magnet moves?
+Answer: By Faraday's law of induction, changing magnetic flux through the coil induces voltage and current; when the magnet stops moving, flux stops changing and current drops to zero.
+
+<|endoftext|>
+
+Question: What is the difference between permutations and combinations?
+Answer: Permutations count arrangements where order matters (e.g., race podiums: n! / (n - r)!), whereas combinations count selections where order does not matter (e.g., committee members: n! / (r!(n - r)!)). Key takeaway: ask whether swapping two chosen items creates a distinct outcome.
+
+<|endoftext|>
+
+Permutations count arrangements where order matters (e.g., race podiums: n! / (n - r)!), whereas combinations count selections where order does not matter (e.g., committee members: n! / (r!(n - r)!)). Key takeaway: ask whether swapping two chosen items creates a distinct outcome.
+
+<|endoftext|>
+
+Transformers step AC voltage up or down using two coils wound around an iron core according to the turns ratio V_s / V_p = N_s / N_p, conserving power ideally.
+
+<|endoftext|>
+
+Question: How does a step-up transformer affect current?
+Answer: Stepping voltage up by the coil turns ratio reduces secondary current proportionally to conserve power. Magnetic flux coupling; V_s / V_p = N_s / N_p; P = V * I conservation. High-voltage power lines transmit energy with lower current to minimize I^2 R resistive heat loss.
+
+<|endoftext|>
+
+Question: What typically forms when a dense oceanic plate subducts beneath a continental plate?
+Answer: Sinking oceanic crust creates a trench and releases water that triggers melting and arc volcanism.
+
+<|endoftext|>
+
+Sinking oceanic crust creates a trench and releases water that triggers melting and arc volcanism.
+
+<|endoftext|>
+
+Opening in media res with an intense crisis before flashing back hooks readers and builds dramatic context. In media res; nonlinear chronology; flashback exposition. Delayed backstory keeps stakes high while gradually explaining character motives.
+
+<|endoftext|>
+
+Question: Explain this communication model.
+Answer: The rhetorical triangle reminds writers to align their persona (ethos), audience values (pathos), and evidence/logic (logos) around a clear purpose.
+
+<|endoftext|>
+
+Question: Why can moral hazard arise in banking?
+Answer: Expectation of bailouts encourages excessive risk-taking. Bailout expectations shift downside risk away from decision-makers.
+
+<|endoftext|>
+
+Question: What is a linear equation like y = 2x + 3?
+Answer: A linear equation describes a straight-line relationship between x and y. Here, 2 is the slope (y increases by 2 whenever x increases by 1) and 3 is the y-intercept (where the line crosses the y-axis). Key takeaway: slope gives rate of change and intercept gives starting value.
+
+<|endoftext|>
+
+A linear equation describes a straight-line relationship between x and y. Here, 2 is the slope (y increases by 2 whenever x increases by 1) and 3 is the y-intercept (where the line crosses the y-axis). Key takeaway: slope gives rate of change and intercept gives starting value.
+
+<|endoftext|>
+
+Transitions like 'however', 'meanwhile', and 'as a result' signal logical relationships so sentences flow smoothly from one idea to the next.
+
+<|endoftext|>
+
+Question: How do transition words improve an essay?
+Answer: Transitions clarify whether the next idea contrasts, adds, or follows as a cause-and-effect result. Logical signposting; smoother reading; clearer argument flow. Explicit connectors keep readers from guessing how adjacent paragraphs relate.
+
+<|endoftext|>
+
+Epigenetic marks—such as DNA methylation at CpG islands and histone acetylation—alter chromatin compaction and gene transcription without changing underlying nucleotide sequences.
+
+<|endoftext|>
+
+Question: How can identical twins develop different disease risks over time?
+Answer: Environmental factors modify DNA methylation and histone tags, altering gene activity without mutating DNA. Non-sequence inheritance; chromatin accessibility; transcriptional silencing or activation. Acetylated histones loosen DNA for transcription, while dense methylation silences promoters.
+
+<|endoftext|>
+
+Question: Why must eigenvalues of a real symmetric matrix be real?
+Answer: By Hermitian symmetry, conjugate transpose equality forces lambda = conj(lambda). The spectral theorem guarantees real orthogonal diagonalization for symmetric matrices.
+
+<|endoftext|>
+
+Question: Why are precision and recall often better than accuracy on imbalanced datasets?
+Answer: If 99% of transactions are legitimate, a model predicting 'legitimate' always gets 99% accuracy while catching zero fraud. Precision measures how many predicted positives are truly positive, and recall measures how many actual positives were caught. Key takeaway: F1-score summarizes precision and recall under class imbalance.
+
+<|endoftext|>
+
+If 99% of transactions are legitimate, a model predicting 'legitimate' always gets 99% accuracy while catching zero fraud. Precision measures how many predicted positives are truly positive, and recall measures how many actual positives were caught. Key takeaway: F1-score summarizes precision and recall under class imbalance.
+
+<|endoftext|>
+
+Question: How do central banks use interest rates to cool inflation?
+Answer: Raising policy interest rates makes borrowing costlier for households and firms while rewarding saving, slowing consumption and investment demand so price pressures ease. Key takeaway: monetary tightening trades slower short-term growth for price stability.
+
+<|endoftext|>
+
+Raising policy interest rates makes borrowing costlier for households and firms while rewarding saving, slowing consumption and investment demand so price pressures ease. Key takeaway: monetary tightening trades slower short-term growth for price stability.
+
+<|endoftext|>
+
+RAM (Random Access Memory) holds programs and data currently in use so the CPU can read them quickly, but its contents disappear when power turns off.
+
+<|endoftext|>
+
+Question: How does RAM differ from permanent storage?
+Answer: RAM is fast, temporary working memory cleared on power loss. High-speed CPU access; volatile storage; holds active apps and data. Unlike an SSD that keeps files permanently, RAM serves as a fast desk for tasks running right now.
+
+<|endoftext|>
+
+The frames animate binary search halving a sorted array repeatedly to locate a target value. Binary search; divide-and-conquer; O(log n) narrowing. Comparing against the midpoint eliminates half the remaining items each iteration.
+
+<|endoftext|>
+
+Question: Explain the CAP theorem in distributed systems.
+Answer: The CAP theorem states that during a network partition (P), a distributed data store must choose between strong consistency (C—every read returns the latest write) and high availability (A—every non-failing node responds). Because partitions cannot be avoided in real networks, systems trade off CP versus AP behavior. Key takeaway: partition tolerance forces an explicit consistency-availability trade-off.
+
+<|endoftext|>
+
+The CAP theorem states that during a network partition (P), a distributed data store must choose between strong consistency (C—every read returns the latest write) and high availability (A—every non-failing node responds). Because partitions cannot be avoided in real networks, systems trade off CP versus AP behavior. Key takeaway: partition tolerance forces an explicit consistency-availability trade-off.
+
+<|endoftext|>
+
+Question: In game theory, a strategy profile is a Nash equilibrium when:
+Answer: Each player's choice is a best response given the strategies chosen by others.
+
+<|endoftext|>
+
+Each player's choice is a best response given the strategies chosen by others.
+
+<|endoftext|>
+
+Question: What is the difference between tone and mood?
+Answer: Tone is the writer's attitude; mood is the feeling evoked in the reader. Authorial attitude (tone) vs reader atmosphere (mood).
+
+<|endoftext|>
+
+Rock Cycle: Any rock type—igneous, sedimentary, or metamorphic—can transform into another via heat/pressure, melting, or weathering.
+
+<|endoftext|>
+
+Any rock type—igneous, sedimentary, or metamorphic—can transform into another via heat/pressure, melting, or weathering. Trace granite turning directly into gneiss under regional metamorphism.
+
+<|endoftext|>
+
+The spring transmits a longitudinal compression wave where particles oscillate parallel to wave travel. Longitudinal wave; compressions and rarefactions; wave propagation. Sound travels through air via this same alternating compression and expansion pattern.
+
+<|endoftext|>
+
+Question: Which unsupervised algorithm produces this grouping?
+Answer: This illustrates K-Means clustering with k=3: unlabeled points are assigned to the nearest centroid (cross), which iteratively updates to each cluster's mean.
+
+<|endoftext|>
+
+Demand vs Quantity Demanded: A change in the good's own price moves along the existing demand curve, changing quantity demanded.
+
+<|endoftext|>
+
+A change in the good's own price moves along the existing demand curve, changing quantity demanded. List five factors that shift demand (income, tastes, substitutes) versus own-price moves.
+
+<|endoftext|>
+
+Splitting run-on sentences, adding a clear topic sentence, and inserting transitions improved clarity. Sentence boundaries; topic sentence; cohesive transitions. Structured paragraphs guide readers cleanly from claim to supporting evidence.
+
+<|endoftext|>
+
+LoRA freezes pretrained weights and trains only compact low-rank adapter matrices. Parameter-efficient fine-tuning; frozen backbone; low-rank decomposition. Updating thin A and B factors dramatically reduces memory and compute cost.
+
+<|endoftext|>
+
+Question: Why were rivers important to ancient civilizations?
+Answer: Provided drinking water, irrigation, fertile silt, and transport. River floodplains enabled agricultural surplus.
+
+<|endoftext|>
+
+Carbon Cycle: Fossil combustion releases geological carbon locked underground for millions of years faster than oceans and forests can absorb it.
+
+<|endoftext|>
+
+Fossil combustion releases geological carbon locked underground for millions of years faster than oceans and forests can absorb it. Compare residence times in atmosphere, biosphere, deep ocean, and sedimentary rocks.
+
+<|endoftext|>
+
+Coase theorem states that with zero transaction costs and clear property rights, private bargaining reaches an efficient externality outcome regardless of initial liability assignment.
+
+<|endoftext|>
+
+Question: Why do environmental externalities still need regulation despite the Coase theorem?
+Answer: High transaction costs among millions of affected citizens prevent efficient private bargaining. Property rights + zero transaction costs; real-world coordination friction; regulatory need. Individual residents cannot easily negotiate directly with thousands of distant polluters.
+
+<|endoftext|>
+
+Question: What is the main function of red blood cells?
+Answer: Hemoglobin inside red blood cells binds oxygen in the lungs and delivers it to tissues.
+
+<|endoftext|>
+
+Hemoglobin inside red blood cells binds oxygen in the lungs and delivers it to tissues.
+
+<|endoftext|>
+
+Greenhouse Effect: Greenhouse warming is driven by CO2 and other gases trapping outgoing infrared heat; ozone depletion lets in UV light.
+
+<|endoftext|>
+
+Greenhouse warming is driven by CO2 and other gases trapping outgoing infrared heat; ozone depletion lets in UV light. Compare wavelengths absorbed by ozone (UV) vs CO2 (infrared).
+
+<|endoftext|>
+
+Symbiosis includes mutualism (both benefit), commensalism (one benefits, other unaffected), and parasitism (one benefits at the host's expense).
+
+<|endoftext|>
+
+Question: Give the key distinction among the three symbiotic relationships.
+Answer: Symbiotic interactions are classified by whether each partner experiences net gain, neutrality, or harm. Mutualism (+/+); commensalism (+/0); parasitism (+/-). Ecological context can shift interactions along this continuum over time.
+
+<|endoftext|>
+
+Question: What is the function of ribosomes?
+Answer: Synthesize proteins by translating mRNA sequences. Ribosomes carry out translation from mRNA to protein.
+
+<|endoftext|>
+
+Question: What does a catalyst do to activation energy?
+Answer: Lowers activation energy without being consumed. Catalysts speed reactions via lower-Ea pathways.
+
+<|endoftext|>
+
+Question: What sparked the Industrial Revolution in 18th-century Britain?
+Answer: Access to coal and iron, new inventions like the steam engine and spinning jenny, expanding trade networks, and agricultural surpluses shifted work from home workshops to mechanized factories. Key takeaway: fossil-fuel machinery transformed production and urbanization.
+
+<|endoftext|>
+
+Access to coal and iron, new inventions like the steam engine and spinning jenny, expanding trade networks, and agricultural surpluses shifted work from home workshops to mechanized factories. Key takeaway: fossil-fuel machinery transformed production and urbanization.
+
+<|endoftext|>
+
+Question: How does the Coriolis effect deflect large-scale winds in the Northern Hemisphere?
+Answer: Earth's eastward rotation causes moving air masses in the Northern Hemisphere to deflect rightward.
+
+<|endoftext|>
+
+Earth's eastward rotation causes moving air masses in the Northern Hemisphere to deflect rightward.
+
+<|endoftext|>
+
+Question: Explain the architecture shown.
+Answer: This illustrates a multi-layer perceptron (feedforward neural network). Input features pass through weighted linear sums and nonlinear activations across hidden layers to produce final predictions.
+
+<|endoftext|>
+
+Question: How does an unreliable narrator affect how readers interpret a story?
+Answer: An unreliable narrator misleads or omits details due to bias, naivety, or self-deception, forcing readers to read between the lines and reconstruct events independently. Key takeaway: questioning the narrator's credibility deepens thematic ambiguity.
+
+<|endoftext|>
+
+An unreliable narrator misleads or omits details due to bias, naivety, or self-deception, forcing readers to read between the lines and reconstruct events independently. Key takeaway: questioning the narrator's credibility deepens thematic ambiguity.
+
+<|endoftext|>
+
+Question: Which cells produce antigen-specific antibodies during an adaptive immune response?
+Answer: Activated B lymphocytes differentiate into plasma cells that secrete antibodies targeting specific antigens.
+
+<|endoftext|>
+
+Activated B lymphocytes differentiate into plasma cells that secrete antibodies targeting specific antigens.
+
+<|endoftext|>
+
+Monetary Transmission: Higher policy rates tighten aggregate demand and anchor inflation expectations downward over the medium term.
+
+<|endoftext|>
+
+Higher policy rates tighten aggregate demand and anchor inflation expectations downward over the medium term. Trace IS-MP / Taylor-rule responses to an inflation shock.
+
+<|endoftext|>
+
+Question: What is the derivative of f(x) = 3x^4 with respect to x?
+Answer: By the power rule, d/dx(3x^4) = 3 * 4x^(4-1) = 12x^3.
+
+<|endoftext|>
+
+By the power rule, d/dx(3x^4) = 3 * 4x^(4-1) = 12x^3.
+
+<|endoftext|>
+
+Question: What fraction is shaded?
+Answer: Three out of eight equal slices are shaded, representing the fraction 3/8 (or 37.5%). The denominator 8 gives total equal parts; numerator 3 gives selected parts.
+
+<|endoftext|>
+
+Question: What is the difference between speed and velocity?
+Answer: Speed measures how fast an object moves regardless of direction (a scalar, like 50 km/h), while velocity includes both speed and direction (a vector, like 50 km/h north). Key takeaway: changing direction changes velocity even if speed stays constant.
+
+<|endoftext|>
+
+Speed measures how fast an object moves regardless of direction (a scalar, like 50 km/h), while velocity includes both speed and direction (a vector, like 50 km/h north). Key takeaway: changing direction changes velocity even if speed stays constant.
+
+<|endoftext|>
+
+Simple interest grows linearly, whereas compound interest accelerates exponentially as interest earns interest. Simple vs compound interest; exponential growth; time horizon. Early compounding creates large long-term wealth gaps over decades.
+
+<|endoftext|>
+
+Question: How do B+ trees optimize database disk indexing compared to binary search trees?
+Answer: B+ trees store many keys per high-fanout node sized to disk pages, keeping tree height very shallow (often 3–4 levels for millions of rows) and reducing disk seeks. Internal nodes store routing keys only, while leaf nodes are linked sequentially for fast range scans. Key takeaway: high branching factor aligns data structures with block storage.
+
+<|endoftext|>
+
+B+ trees store many keys per high-fanout node sized to disk pages, keeping tree height very shallow (often 3–4 levels for millions of rows) and reducing disk seeks. Internal nodes store routing keys only, while leaf nodes are linked sequentially for fast range scans. Key takeaway: high branching factor aligns data structures with block storage.
+
+<|endoftext|>
+
+Big-O Complexity: Two nested loops each iterating n times execute O(n^2) operations.
+
+<|endoftext|>
+
+Two nested loops each iterating n times execute O(n^2) operations. Count inner-loop executions for n=4, 8, and 16 to observe quadratic growth.
+
+<|endoftext|>
+
+Question: Why does electronegativity increase across a period and decrease down a group?
+Answer: Moving left to right across a period adds protons to the same principal energy shell, increasing effective nuclear charge and pulling bonding electrons closer. Moving down a group adds inner electron shells that shield valence electrons and increase atomic radius. Key takeaway: effective nuclear charge and shielding govern periodic trends.
+
+<|endoftext|>
+
+Moving left to right across a period adds protons to the same principal energy shell, increasing effective nuclear charge and pulling bonding electrons closer. Moving down a group adds inner electron shells that shield valence electrons and increase atomic radius. Key takeaway: effective nuclear charge and shielding govern periodic trends.
+
+<|endoftext|>
+
+El Nino weakens trade winds across the equatorial Pacific, letting warm surface water spread eastward and shifting global rainfall and drought patterns.
+
+<|endoftext|>
+
+Question: How does El Nino alter Pacific ocean upwelling?
+Answer: Warm surface pooling suppresses cold nutrient-rich upwelling off South America, reducing fisheries. Weakened trade winds; warm eastern Pacific; global teleconnections. Disrupted ocean-atmosphere coupling shifts jet streams and monsoon rainfall worldwide.
+
+<|endoftext|>
+
+Question: What distribution is illustrated?
+Answer: This shows a normal (Gaussian) distribution. Its mean, median, and mode coincide at the center, with about 68% of data within one standard deviation.
+
+<|endoftext|>
+
+Question: What is the role of the learning rate in gradient descent?
+Answer: Controls step size during parameter updates. Learning rate scales gradient descent step sizes.

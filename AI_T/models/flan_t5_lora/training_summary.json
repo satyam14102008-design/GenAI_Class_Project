@@ -1,0 +1,15 @@
+{
+  "base_model": "google/flan-t5-small",
+  "device": "mps",
+  "seed": 42,
+  "epochs": 12,
+  "train_examples": 400,
+  "val_examples": 50,
+  "trainable_params": 2555904,
+  "total_params": 79517056,
+  "trainable_pct": 3.2143,
+  "train_loss": 3.2672,
+  "best_val_loss": 3.1626,
+  "best_model_checkpoint": "/Users/ajiteshkaran/Generative AI/AI_T/models/checkpoints/checkpoint-300",
+  "adapter_output_dir": "/Users/ajiteshkaran/Generative AI/AI_T/models/flan_t5_lora"
+}
