@@ -1,1 +1,5 @@
 .env
+Module 4/.venv/
+Module 4/__pycache__/
+Module 4/local_ouput/
+Module 4/student_advisor_adapter/
